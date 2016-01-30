@@ -15,7 +15,7 @@ Once you open the Pull Request, you can see what is about to be merged. You can 
 [For more information on pull request, visit Pull Request page](https://help.github.com/articles/using-pull-requests/)
 
 **Watch A Project:** 
-Subscribe to watch a project on the project page. When the owner updates the project, you will see what happened in your dashboard.
+Subscribe to watch a project on the project page. When the owner updates the project, you will see what happened in your dashboard. 
 
 **2. How do I find someone to do a code reviewer?**
 
