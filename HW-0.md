@@ -32,7 +32,7 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 **5. What happens if I receive feedback that I should make some changes? Should I ask the original reviewer to look at the changes after I'm done?**
 
- *
+ * After you are done with your changes, you can create a Pull Request to notify your team or selected members of your team including the original reviewer. Upon receiving your Pull Request, the interested parties will review your changes.
 
 **6. I committed a change that fixed an issue. Should I close it?**
 
