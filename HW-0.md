@@ -28,8 +28,16 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 **4. I just started working on an issue. Should I assign it to myself?**
  * Yes. In this way, your team knows that the particular issues is being addressed by you. Also, keep in mind that one assignee is responsible for working on the issue at any given time.
 
- * GitHub's Issue tracker is useful in keeping track of tasks, enhancements and bugs. It is similar to bug tracker.
+ * It is similar to bug tracker, but GitHub's Issue tracker is more than just bug tracker. It is useful in keeping track of tasks, enhancements and bugs. 
 
 **5. What happens if I receive feedback that I should make some changes? Should I ask the original reviewer to look at the changes after I'm done?**
 
+ *
+
 **6. I committed a change that fixed an issue. Should I close it?**
+
+ * If you name an issue using the keyword (see list below) such as 'Fixes#1' and your commit message include the name, it will automatically close the issue when you commit it.  Otherwise, you should go to the Issue tracker and close it.
+
+>* Close, Closes, Closed
+* Fix, Fixes, Fixed
+* Resolve, Resolves, Resolved
