@@ -26,6 +26,9 @@ Subscribe to watch a project on the project page. When the owner updates the pro
 
 
 **4. I just started working on an issue. Should I assign it to myself?**
+ * Yes. In this way, your team knows that the particular issues is being addressed by you. Also, keep in mind that one assignee is responsible for working on the issue at any given time.
+
+ * GitHub's Issue tracker is useful in keeping track of tasks, enhancements and bugs. It is similar to bug tracker.
 
 **5. What happens if I receive feedback that I should make some changes? Should I ask the original reviewer to look at the changes after I'm done?**
 
