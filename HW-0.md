@@ -1,8 +1,8 @@
 
 ***
-Frequently Asked Questions
+**Frequently Asked Questions**
 
-1. How do I use GitHub to perform a code review?
+1. **How do I use GitHub to perform a code review?**
 
 There are a couple ways to check if any changes (updates or new code) have been made which requires code review: 
 
@@ -10,7 +10,7 @@ Check to see if someone in your team has made any Pull Request. Pull Requests ar
 
 For more information on pull request, visit  https://help.github.com/articles/using-pull-requests/
 
-2. How do I find someone to do a code reviewer?
+1. **2. How do I find someone to do a code reviewer?**
 
 
 3.What should I look for when I perform a code review?
