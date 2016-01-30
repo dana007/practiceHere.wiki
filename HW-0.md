@@ -10,6 +10,8 @@ There are a couple ways to check if any changes (updates or new code) have been 
 
 **Pull Request:** Check to see if someone in your team has made any Pull Request. Pull Requests are made by your team members to alert that they have pushed changes to the repository.
 
+Once you open the Pull Request, you can see what is about to be merged. You can also start discussion regarding the changes. There are three tabs, Conversation, Commits and Files Changed. In Files Changed tab, you can see the diff of commits and can leave inline comments.
+
 [For more information on pull request, visit Pull Request page](https://help.github.com/articles/using-pull-requests/)
 
 **Watch A Project:** 
