@@ -12,8 +12,7 @@ For more information on pull request, visit  https://help.github.com/articles/us
 **Watch A Project:** 
 Subscribe to watch a project on the project page. When the owner updates the project, you will see what happened in your dashboard.
 
-[[C:\Users\peppo\OneDrive\Documents\GMU\SWE 626 - Project Lab\watchProject.png]]
-
+![](C:\Users\peppo\OneDrive\Documents\GMU\SWE 626 - Project Lab\watchProject.png)
 
 **2. How do I find someone to do a code reviewer?**
 
